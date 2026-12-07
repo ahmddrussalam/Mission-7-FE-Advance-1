@@ -31,3 +31,7 @@ dist-ssr
 
 # Env lokal (contoh ada di .env.example)
 .env
+.vercel
+
+.vercel
+.env*
