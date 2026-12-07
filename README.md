@@ -44,4 +44,3 @@ cp .env.example .env   # isi VITE_API_BASE_URL
 npm run dev
 ```
 
-`npm run seed` mengisi 9 kelas awal kalau resource MockAPI masih kosong.
